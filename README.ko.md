@@ -310,31 +310,12 @@ GET  /api/batch-status     — 배치 진행 상태 조회
 ## 다운로드
 
 - **macOS / Windows**: [GitHub Releases](https://github.com/touchizen/AutoFlowCut/releases)
-- **Windows (MS Store)**: [Microsoft Store](https://apps.microsoft.com/detail/9N38G1SCG12J)
 
 ## 링크
 
 - **홈페이지**: [touchizen.com](https://touchizen.com)
 - **Discord**: [touchizen](https://discord.gg/DTMMs8TZDN)
 - **문의**: gordon.ahn@touchizen.com
-
-## 기여 & 보상
-
-AutoFlowCut에 대한 커뮤니티 기여에 적극적으로 보상합니다.
-
-### 🐞 버그 수정 → 사용 크레딧
-
-앱의 버그를 찾아 수정하고 PR을 보내주세요. 리뷰 후 머지되면 기여도 평가에 따라
-**사용 크레딧**을 드립니다 — **최소 10회 생성**부터 **1년 무제한 사용**까지.
-
-### 🔌 수익모델 플러그인 → 머지
-
-수익 모델을 더하는 플러그인을 개발하셨나요? PR을 보내주세요. 프로젝트에 맞고
-안전하게 만들어진 플러그인은 **리뷰 후 머지**하고 세부 사항을 함께 조율합니다.
-
-PR을 열거나 [Discord](https://discord.gg/DTMMs8TZDN)에서 논의를 시작하세요. 모든
-기여는 MIT 라이선스로 받습니다 — [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 보상 규모는
-각 기여의 품질과 영향도에 따라 메인테이너 재량으로 지급됩니다.
 
 ## 라이선스
 

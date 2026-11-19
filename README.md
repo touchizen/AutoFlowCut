@@ -310,33 +310,12 @@ GET  /api/batch-status     — Query batch progress
 ## Download
 
 - **macOS / Windows**: [GitHub Releases](https://github.com/touchizen/AutoFlowCut/releases)
-- **Windows (MS Store)**: [Microsoft Store](https://apps.microsoft.com/detail/9N38G1SCG12J)
 
 ## Links
 
 - **Homepage**: [touchizen.com](https://touchizen.com)
 - **Discord**: [touchizen](https://discord.gg/DTMMs8TZDN)
 - **Contact**: gordon.ahn@touchizen.com
-
-## Contributing & Rewards
-
-We actively reward community contributions to AutoFlowCut.
-
-### 🐞 Bug fixes → usage credits
-
-Find a bug in the app, fix it, and open a PR. Once it's reviewed and merged, you
-receive **usage credits** sized to the impact of your contribution — from a
-**minimum of 10 generations** up to **1 year of unlimited use**.
-
-### 🔌 Revenue-model plugins → merged
-
-Built a plugin that adds a revenue model? Open a PR. We **review and merge**
-well-built, secure plugins that fit the project, and work out the details with you.
-
-Open a PR or start a discussion on [Discord](https://discord.gg/DTMMs8TZDN). All
-contributions are accepted under the MIT License — see [CONTRIBUTING.md](CONTRIBUTING.md).
-Reward amounts are granted at the maintainer's discretion based on the quality and
-impact of each contribution.
 
 ## License
 
