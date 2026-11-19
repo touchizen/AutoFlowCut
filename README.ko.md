@@ -2,11 +2,8 @@
 
 <kbd>[🇺🇸 English](README.md)</kbd> <kbd>🇰🇷 한국어</kbd>
 
-<p align="center">
-  <a href="https://youtu.be/mYnfgqvCkME">
-    <img src="docs/youtube-thumb-ko.png" alt="AutoFlowCut 소개 영상 - 클릭해서 재생" width="720">
-  </a>
-</p>
+> [!WARNING]
+> **AutoFlowCut은 더 이상 운영하지 않습니다.** 개발과 지원이 종료되어 앞으로 업데이트나 버그 수정은 없습니다. 소스 코드는 AGPL v3 라이선스로 계속 공개됩니다.
 
 Google Flow 로그인 또는 내 Gemini / Veo API 키로 이미지/비디오를 **대량 생성**하고, **CapCut / Premiere Pro / Vrew** 프로젝트로 원클릭 내보내기하는 데스크톱 앱.
 
@@ -318,7 +315,6 @@ GET  /api/batch-status     — 배치 진행 상태 조회
 ## 링크
 
 - **홈페이지**: [touchizen.com](https://touchizen.com)
-- **Youtube**: [@터치즌](https://youtube.com/@터치즌)
 - **Discord**: [touchizen](https://discord.gg/DTMMs8TZDN)
 - **문의**: gordon.ahn@touchizen.com
 

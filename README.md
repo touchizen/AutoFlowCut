@@ -2,11 +2,8 @@
 
 <kbd>🇺🇸 English</kbd> <kbd>[🇰🇷 한국어](README.ko.md)</kbd>
 
-<p align="center">
-  <a href="https://youtu.be/cqxvDx9HTvQ">
-    <img src="docs/youtube-thumb-en.png" alt="AutoFlowCut intro video - click to play" width="720">
-  </a>
-</p>
+> [!WARNING]
+> **AutoFlowCut is no longer maintained.** Development and support have ended, and no further updates or bug fixes will be released. The source code remains available here under the AGPL v3 license.
 
 A desktop app that **mass-generates** images and videos — via Google Flow login or your own Gemini / Veo API key — and exports them to **CapCut / Premiere Pro / Vrew** projects in one click.
 
@@ -318,7 +315,6 @@ GET  /api/batch-status     — Query batch progress
 ## Links
 
 - **Homepage**: [touchizen.com](https://touchizen.com)
-- **YouTube**: [@touchizen](https://youtube.com/@touchizen)
 - **Discord**: [touchizen](https://discord.gg/DTMMs8TZDN)
 - **Contact**: gordon.ahn@touchizen.com
 
