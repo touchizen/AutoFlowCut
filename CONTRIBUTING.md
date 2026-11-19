@@ -52,14 +52,14 @@ Before opening a PR, please confirm:
 - [ ] Commit messages follow the existing style
       (`type(scope): short description`, e.g. `fix(video): ...`).
 - [ ] Your contribution is your own work (or you have the right to contribute
-      it under AGPL v3).
+      it under the MIT License).
 
 ## License
 
-AutoFlowCut is licensed under **GNU AGPL v3.0-only**. See [LICENSE](LICENSE).
+AutoFlowCut is licensed under the **MIT License**. See [LICENSE](LICENSE).
 
 By submitting a pull request, you agree that your contribution is licensed
-under the same AGPL v3 terms as the rest of the project (this is the standard
+under the same MIT terms as the rest of the project (this is the standard
 GitHub "inbound = outbound" rule). No separate Contributor License Agreement
 is required.
 

@@ -3,12 +3,12 @@
 <kbd>🇺🇸 English</kbd> <kbd>[🇰🇷 한국어](README.ko.md)</kbd>
 
 > [!WARNING]
-> **AutoFlowCut is no longer maintained.** Development and support have ended, and no further updates or bug fixes will be released. The source code remains available here under the AGPL v3 license.
+> **AutoFlowCut is no longer maintained.** Development and support have ended, and no further updates or bug fixes will be released. The source code remains available here under the MIT License.
 
 A desktop app that **mass-generates** images and videos — via Google Flow login or your own Gemini / Veo API key — and exports them to **CapCut / Premiere Pro / Vrew** projects in one click.
 
 [![Release](https://img.shields.io/github/v/release/touchizen/AutoFlowCut)](https://github.com/touchizen/AutoFlowCut/releases)
-[![License: AGPL v3](https://img.shields.io/badge/license-AGPL%20v3-blue)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 ## Overview
 
@@ -334,23 +334,23 @@ Built a plugin that adds a revenue model? Open a PR. We **review and merge**
 well-built, secure plugins that fit the project, and work out the details with you.
 
 Open a PR or start a discussion on [Discord](https://discord.gg/DTMMs8TZDN). All
-contributions are accepted under AGPL v3 — see [CONTRIBUTING.md](CONTRIBUTING.md).
+contributions are accepted under the MIT License — see [CONTRIBUTING.md](CONTRIBUTING.md).
 Reward amounts are granted at the maintainer's discretion based on the quality and
 impact of each contribution.
 
 ## License
 
-Copyright (C) 2026 Touchizen
+Copyright (c) 2026 Touchizen
 
-This program is free software: you can redistribute it and/or modify it under
-the terms of the **GNU Affero General Public License v3** as published by the
-Free Software Foundation. See [LICENSE](LICENSE) for the full text.
+AutoFlowCut is released under the **MIT License**. You may use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of it, as long as the
+copyright notice and license text are included. See [LICENSE](LICENSE) for the
+full text.
 
-> **What this means**: you are free to use, modify, and self-host AutoFlowCut.
-> If you distribute a modified version — including running it as a hosted
-> network service — your changes must also be released under AGPL v3.
+Bundled third-party components (FFmpeg binaries, NanumGothic font) keep their own
+licenses — see [LICENSES/](LICENSES).
 
-Contributions are accepted under the same AGPL v3 license — see
+Contributions are accepted under the same MIT License — see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---

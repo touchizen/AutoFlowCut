@@ -3,12 +3,12 @@
 <kbd>[🇺🇸 English](README.md)</kbd> <kbd>🇰🇷 한국어</kbd>
 
 > [!WARNING]
-> **AutoFlowCut은 더 이상 운영하지 않습니다.** 개발과 지원이 종료되어 앞으로 업데이트나 버그 수정은 없습니다. 소스 코드는 AGPL v3 라이선스로 계속 공개됩니다.
+> **AutoFlowCut은 더 이상 운영하지 않습니다.** 개발과 지원이 종료되어 앞으로 업데이트나 버그 수정은 없습니다. 소스 코드는 MIT 라이선스로 계속 공개됩니다.
 
 Google Flow 로그인 또는 내 Gemini / Veo API 키로 이미지/비디오를 **대량 생성**하고, **CapCut / Premiere Pro / Vrew** 프로젝트로 원클릭 내보내기하는 데스크톱 앱.
 
 [![Release](https://img.shields.io/github/v/release/touchizen/AutoFlowCut)](https://github.com/touchizen/AutoFlowCut/releases)
-[![License: AGPL v3](https://img.shields.io/badge/license-AGPL%20v3-blue)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 ## 개요
 
@@ -333,21 +333,21 @@ AutoFlowCut에 대한 커뮤니티 기여에 적극적으로 보상합니다.
 안전하게 만들어진 플러그인은 **리뷰 후 머지**하고 세부 사항을 함께 조율합니다.
 
 PR을 열거나 [Discord](https://discord.gg/DTMMs8TZDN)에서 논의를 시작하세요. 모든
-기여는 AGPL v3 로 받습니다 — [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 보상 규모는
+기여는 MIT 라이선스로 받습니다 — [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 보상 규모는
 각 기여의 품질과 영향도에 따라 메인테이너 재량으로 지급됩니다.
 
 ## 라이선스
 
-Copyright (C) 2026 Touchizen
+Copyright (c) 2026 Touchizen
 
-본 프로그램은 자유 소프트웨어입니다. **GNU Affero General Public License v3**
-조건에 따라 자유롭게 사용·수정·재배포할 수 있습니다. 전체 라이선스 텍스트는
-[LICENSE](LICENSE) 파일을 참고하세요.
+AutoFlowCut은 **MIT 라이선스**로 공개됩니다. 저작권 표시와 라이선스 전문만 함께
+넣으면 사용·복제·수정·병합·배포·재라이선스·판매를 자유롭게 할 수 있습니다. 전체
+라이선스 텍스트는 [LICENSE](LICENSE) 파일을 참고하세요.
 
-> **요약**: 자유롭게 사용·수정·자가 호스팅 가능. 단, 수정본을 배포하거나 수정본으로
-> 네트워크 서비스를 운영하는 경우, 변경 사항도 AGPL v3 로 공개해야 합니다.
+함께 들어 있는 서드파티 구성요소(FFmpeg 바이너리, 나눔고딕 폰트)는 각자의 라이선스를
+따릅니다 — [LICENSES/](LICENSES) 참고.
 
-기여는 동일한 AGPL v3 라이선스로 받습니다 — [CONTRIBUTING.md](CONTRIBUTING.md) 참고.
+기여는 동일한 MIT 라이선스로 받습니다 — [CONTRIBUTING.md](CONTRIBUTING.md) 참고.
 
 ---
 
